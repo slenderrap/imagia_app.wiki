@@ -17,7 +17,7 @@
 ## Instal·lació
 1. Clona aquest repositori al teu ordinador:
    ```sh
-   git clone https://github.com/usuari/imagia_app.git
+   git clone https://github.com/slenderrap/imagia_app.git
    ```
 2. Obre el projecte amb **Android Studio**.
 3. Assegura't de tenir instal·lat el SDK d'Android necessari.
